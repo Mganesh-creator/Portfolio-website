@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Maddepuri Ganesh — Software Developer</title>
+  <script>
+    window.tailwind = window.tailwind || {};
+    window.tailwind.config = {
+      corePlugins: {
+        preflight: false
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -77,7 +86,7 @@
           </div>
           <div class="stat-sep"></div>
           <div class="stat-item">
-            <span class="stat-num counter" data-target="3">0</span><span class="stat-plus">+</span>
+            <span class="stat-num counter" data-target="4">0</span><span class="stat-plus">+</span>
             <span class="stat-lbl">Projects</span>
           </div>
           <div class="stat-sep"></div>
@@ -338,16 +347,28 @@
           </div>
         </div>
 
-        <div class="proj-card glass reveal">
-          <div class="proj-img" style="--pa:#ff6b6b;--pb:#ffd166">
-            <svg width="56" height="56" viewBox="0 0 60 60" fill="none"><rect x="10" y="12" width="40" height="36" rx="5" stroke="white" stroke-width="2" fill="none" opacity=".65"/><path d="M18 23l5 5-5 5M28 34h13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><circle cx="43" cy="19" r="5" stroke="white" stroke-width="1.6" fill="none" opacity=".75"/><path d="M41.5 19l1.2 1.2 2.2-2.6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><path d="M18 41h24" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity=".45"/></svg>
+        <div class="proj-card glass reveal group relative overflow-hidden transition-all duration-500 hover:-translate-y-2 hover:border-cyan-300/30 hover:shadow-[0_30px_90px_rgba(0,229,255,0.16)]">
+          <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan-300/70 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"></div>
+          <div class="proj-img relative" style="--pa:#ff6b6b;--pb:#ffd166">
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.24),transparent_34%),linear-gradient(135deg,rgba(5,8,16,0.18),rgba(5,8,16,0.62))]"></div>
+            <div class="relative z-10 grid h-20 w-20 place-items-center rounded-2xl border border-white/20 bg-black/20 shadow-2xl backdrop-blur-md transition duration-500 group-hover:scale-110 group-hover:rotate-3">
+              <svg width="56" height="56" viewBox="0 0 60 60" fill="none"><rect x="10" y="12" width="40" height="36" rx="5" stroke="white" stroke-width="2" fill="none" opacity=".65"/><path d="M18 23l5 5-5 5M28 34h13" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><circle cx="43" cy="19" r="5" stroke="white" stroke-width="1.6" fill="none" opacity=".75"/><path d="M41.5 19l1.2 1.2 2.2-2.6" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".9"/><path d="M18 41h24" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity=".45"/></svg>
+            </div>
           </div>
           <div class="proj-body">
-            <div class="proj-tags"><span>AI</span><span>Code Review</span><span>Web App</span></div>
-            <h3>AI Code Review Platform</h3>
-            <p>AI-powered platform that analyzes source code, highlights bugs and quality issues, and suggests improvements to help developers write cleaner, more reliable software.</p>
+            <div class="proj-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>Gemini API</span></div>
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <h3>AI Code Review Assistant</h3>
+              <span class="rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-cyan-200">Full Stack</span>
+            </div>
+            <p>Recruiter-friendly AI review tool that scans repositories, detects improvement areas, and returns clear suggestions for cleaner, faster, production-ready code.</p>
+            <ul class="grid gap-2 text-sm text-slate-300/90">
+              <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300"></span><span>Multi-file repository scanning</span></li>
+              <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300"></span><span>Automated code review suggestions</span></li>
+              <li class="flex gap-2"><span class="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-300"></span><span>AI-powered optimization feedback</span></li>
+            </ul>
             <div class="proj-links">
-              <a href="https://github.com/MaddepuriGanesh" target="_blank" class="proj-link">⌥ GitHub</a>
+              <a href="https://github.com/MaddepuriGanesh" target="_blank" class="inline-flex items-center justify-center rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-slate-100 transition duration-300 hover:-translate-y-0.5 hover:border-cyan-300/50 hover:text-cyan-200">GitHub</a>
             </div>
           </div>
         </div>
